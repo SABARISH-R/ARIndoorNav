@@ -3,7 +3,7 @@ import { defineConfig } from "vite";
 
 export default defineConfig({
     assetsInclude: ["**/*.gltf"],
-    base: "/ARIndoorNavigation-Threejs/",
+    base: "/ARIndoorNav",
     publicDir: "static/",
     server: {
         host: true,
